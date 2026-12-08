@@ -76,3 +76,10 @@ def test_category_stats_includes_empty_categories_and_status_counts(sample_db):
     rows = {row["類別"]: row for row in repository.category_stats(sample_db)}
     assert rows["鑰匙"] == {"類別": "鑰匙", "總件數": 0, "待認領": 0, "已認領": 0}
     assert rows["雨傘"] == {"類別": "雨傘", "總件數": 2, "待認領": 1, "已認領": 1}
+
+def test_w12_category_stats_after_claim(sample_db):
+repository.mark_claimed(sample_db, 1, "⼩明")
+stats = {s["類別"]: s for s in repository.category_stats(sample_db)}
+assert stats["⾬傘"]["總件數"] == 2
+assert stats["⾬傘"]["已認領"] == 1
+assert stats["⾬傘"]["待認領"] == 2

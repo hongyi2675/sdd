@@ -1,0 +1,13 @@
+[33mcommit ec8318e0d1187f0b3e25a5fd097d16c79f21b93c[m[33m ([m[1;31morigin/ci-setup[m[33m)[m
+Author: hongyi2675 <hongyi2675@gmail.com>
+Date:   Tue Dec 8 13:46:40 2026 +0800
+
+    W12：加⼊ CI
+
+ sdd-w12-ci-kit/.github/workflows/ci.yml |  25 [32m+++++[m
+ sdd-w12-ci-kit/check_w12.py             | 133 [32m+++++++++++++++++++++++++[m
+ sdd-w12-ci-kit/mutation_check.py        | 166 [32m++++++++++++++++++++++++++++++++[m
+ sdd-w12-ci-kit/run_checks.py            |  65 [32m+++++++++++++[m
+ sdd-w13                                 |   1 [32m+[m
+ week11                                  |   1 [32m+[m
+ 6 files changed, 391 insertions(+)
